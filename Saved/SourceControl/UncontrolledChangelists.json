@@ -1,0 +1,52 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Input/IMC_Default.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/BS_locomotion_rifle.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/ABP_ShadowOpsCharacter.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/BP_Character.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Ch15_1001_Diffuse.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Ch15_1001_Glossiness.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Ch15_1001_Normal.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Ch15_1001_Specular.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Ch15_1002_Diffuse.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Ch15_1002_Emissive.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Ch15_1002_Glossiness.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Ch15_1002_Normal.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Ch15_1002_Specular.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Ch15_body.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Ch15_body1.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Input/Actions/IA_Crounch.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Input/Actions/IA_Interact.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Input/Actions/IA_Sprint.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Skateboarding.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Skateboarding_Anim.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Skateboarding_PhysicsAsset.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/Skateboarding_Skeleton.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/firing_rifle.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/hit_reaction.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/reloading.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/rifle_aiming_idle.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/rifle_jump.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/rifle_run.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/run_backwards.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/strafe.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/strafe__2_.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/strafe_left.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/strafe_right.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/toss_grenade.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/turn_left.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/turning_right_45_degrees.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/walking.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/animation/walking_backwards.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/AO_Rifle.uasset",
+				"C:/Users/ugobl/OneDrive/Documents/Unreal Projects/Homework/Content/Characters/Soldier/universfield-heavy-walking-footsteps-352771.uasset"
+			]
+		}
+	]
+}

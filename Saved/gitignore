@@ -1,0 +1,74 @@
+# Unreal Engine generated files - Exclude
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+*.VC.db
+*.VC.db-shm
+*.VC.db-wal
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+*.mod
+
+# Fortran module files
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+*.elf
+
+# Editor-specific files
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Package / dependency files
+node_modules/
+.npm/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Engine files (optional - uncomment if needed)
+# /Engine/
+
+# Keep these important files
+!.gitkeep
